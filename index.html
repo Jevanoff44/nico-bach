@@ -41,6 +41,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans
 .dates{margin:0 0 12px;color:var(--muted);font-size:16px}
 .btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:0 18px;margin-top:8px;border-radius:12px;background:var(--coral);color:#fff;font-weight:800;font-size:16px;text-decoration:none}
 .btn.alt{background:var(--sea2)}
+.pick{margin:0 0 4px 2px;font-size:14px;color:var(--muted)}
 .btn:hover{filter:brightness(1.07)}
 .btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .foot{margin:24px 0 0;font-size:14px;color:var(--muted)}
@@ -52,7 +53,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans
 <header class="hero">
   <div class="in">
     <h1>Nico's bach: flights to Puerto</h1>
-    <p>Hey guys! Here are a few ways to get to Puerto, depending on how much time you want in Mexico City. Each option is 2 flights. Every button opens the exact flight you need to book. Book both and you're set, there and back.</p>
+    <p>Hey guys! Here are a few ways to get to Puerto, depending on how much time you want in Mexico City. Each option is 2 flights. The buttons go straight to the airline. Viva is already picked for you. On United, pick the times shown. Book both and you're set, there and back.</p>
   </div>
   <svg class="waves" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <circle cx="930" cy="84" r="54" fill="var(--sun)"/>
@@ -68,22 +69,25 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans
       <span class="day">Option 1</span>
       <h2>Mexico City early crew</h2>
       <p class="dates">Mon Feb 15 to Tue Feb 23</p>
-      <a class="btn" href="https://www.google.com/travel/flights/s/VqZt67dTcyg7mW166">United round trip <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn alt" href="https://www.google.com/travel/flights/s/vhYobutDYb6kchDP7">Viva round trip <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.united.com/en/us/fsr/choose-flights?f=DEN&amp;t=MEX&amp;d=2027-02-15&amp;r=2027-02-23&amp;px=1&amp;taxng=1&amp;idx=1&amp;tt=RT&amp;sc=7,7&amp;clm=7&amp;st=bestmatches&amp;tqp=R">United round trip <span aria-hidden="true">&rarr;</span></a>
+      <p class="pick">Pick 9:41 AM there, 5:50 PM home</p>
+      <a class="btn alt" href="https://www.vivaaerobus.com/en-us/book/options?itineraryCode=MEX_PXM_20270218_1182.PXM_MEX_20270223_1183&amp;passengers=A1&amp;currency=USD">Viva round trip <span aria-hidden="true">&rarr;</span></a>
     </section>
     <section class="card">
       <span class="day">Option 2</span>
       <h2>One night in Mexico City</h2>
       <p class="dates">Wed Feb 17 to Tue Feb 23</p>
-      <a class="btn" href="https://www.google.com/travel/flights/s/k7M6HxXckyk9482h7">United round trip <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn alt" href="https://www.google.com/travel/flights/s/vhYobutDYb6kchDP7">Viva round trip <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.united.com/en/us/fsr/choose-flights?f=DEN&amp;t=MEX&amp;d=2027-02-17&amp;r=2027-02-23&amp;px=1&amp;taxng=1&amp;idx=1&amp;tt=RT&amp;sc=7,7&amp;clm=7&amp;st=bestmatches&amp;tqp=R">United round trip <span aria-hidden="true">&rarr;</span></a>
+      <p class="pick">Pick 9:41 AM there, 5:50 PM home</p>
+      <a class="btn alt" href="https://www.vivaaerobus.com/en-us/book/options?itineraryCode=MEX_PXM_20270218_1182.PXM_MEX_20270223_1183&amp;passengers=A1&amp;currency=USD">Viva round trip <span aria-hidden="true">&rarr;</span></a>
     </section>
     <section class="card">
       <span class="day">Option 3</span>
       <h2>Straight to Puerto</h2>
       <p class="dates">Thu Feb 18 to Tue Feb 23</p>
-      <a class="btn" href="https://www.google.com/travel/flights/s/zdm2aygLid7t9hr46">United <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn alt" href="https://www.google.com/travel/flights/s/FuLVeGrBGygRGwGn6">Viva one way <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.united.com/en/us/fsr/choose-flights?itip=DEN_PXM_2027-02-18*MEX_DEN_2027-02-23&amp;sc=7,7&amp;st=bestmatches&amp;tt=2&amp;px=1&amp;taxng=1&amp;clm=7&amp;tqp=R">United <span aria-hidden="true">&rarr;</span></a>
+      <p class="pick">Pick 5:00 AM there, 5:50 PM home</p>
+      <a class="btn alt" href="https://www.vivaaerobus.com/en-us/book/options?itineraryCode=PXM_MEX_20270223_1183&amp;passengers=A1&amp;currency=USD">Viva one way <span aria-hidden="true">&rarr;</span></a>
     </section>
   </div>
   <p class="foot">Everyone lands back in Denver Tuesday night, Feb 23.</p>
