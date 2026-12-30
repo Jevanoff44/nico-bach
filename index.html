@@ -23,20 +23,8 @@
    COLOUR Pacific blue field, sand ground, coral buttons
    TYPE Archivo 800 + Archivo
    LAYOUT title on the blue band, three cards in a row; stacked on phone */
-:root{color-scheme:light dark;
---bg:light-dark(#f6efe3,#0c1d24);
---ink:light-dark(#10232a,#eef3f1);
---muted:light-dark(#53656a,#9fb3b6);
---card:light-dark(#fffdf8,#132b34);
---line:light-dark(#e3d8c5,#244550);
---sea:light-dark(#0f5f7a,#0b3f52);
---sea2:light-dark(#1a87a4,#14627c);
---foam:light-dark(#d9f0f2,#8fc9d2);
---sun:#ffb347;
---coral:light-dark(#e8552a,#ff7a4d);
---tag:light-dark(#fbe3d6,#3a2a24)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--sun:#ffb347;--bg:#f6efe3;--ink:#10232a;--muted:#53656a;--card:#fffdf8;--line:#e3d8c5;--sea:#0f5f7a;--sea2:#1a87a4;--foam:#d9f0f2;--coral:#e8552a;--tag:#fbe3d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1d24;--ink:#eef3f1;--muted:#9fb3b6;--card:#132b34;--line:#244550;--sea:#0b3f52;--sea2:#14627c;--foam:#8fc9d2;--coral:#ff7a4d;--tag:#3a2a24}}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
@@ -80,22 +68,22 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans
       <span class="day">Option 1</span>
       <h2>Mexico City early crew</h2>
       <p class="dates">Mon Feb 15 to Tue Feb 23</p>
-      <a class="btn" href="https://www.google.com/travel/flights/s/VqZt67dTcyg7mW166" target="_blank" rel="noopener">United round trip <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn alt" href="https://www.google.com/travel/flights/s/vhYobutDYb6kchDP7" target="_blank" rel="noopener">Viva round trip <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.google.com/travel/flights/s/VqZt67dTcyg7mW166">United round trip <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn alt" href="https://www.google.com/travel/flights/s/vhYobutDYb6kchDP7">Viva round trip <span aria-hidden="true">&rarr;</span></a>
     </section>
     <section class="card">
       <span class="day">Option 2</span>
       <h2>One night in Mexico City</h2>
       <p class="dates">Wed Feb 17 to Tue Feb 23</p>
-      <a class="btn" href="https://www.google.com/travel/flights/s/k7M6HxXckyk9482h7" target="_blank" rel="noopener">United round trip <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn alt" href="https://www.google.com/travel/flights/s/vhYobutDYb6kchDP7" target="_blank" rel="noopener">Viva round trip <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.google.com/travel/flights/s/k7M6HxXckyk9482h7">United round trip <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn alt" href="https://www.google.com/travel/flights/s/vhYobutDYb6kchDP7">Viva round trip <span aria-hidden="true">&rarr;</span></a>
     </section>
     <section class="card">
       <span class="day">Option 3</span>
       <h2>Straight to Puerto</h2>
       <p class="dates">Thu Feb 18 to Tue Feb 23</p>
-      <a class="btn" href="https://www.google.com/travel/flights/s/zdm2aygLid7t9hr46" target="_blank" rel="noopener">United <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn alt" href="https://www.google.com/travel/flights/s/FuLVeGrBGygRGwGn6" target="_blank" rel="noopener">Viva one way <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn" href="https://www.google.com/travel/flights/s/zdm2aygLid7t9hr46">United <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn alt" href="https://www.google.com/travel/flights/s/FuLVeGrBGygRGwGn6">Viva one way <span aria-hidden="true">&rarr;</span></a>
     </section>
   </div>
   <p class="foot">Everyone lands back in Denver Tuesday night, Feb 23.</p>
